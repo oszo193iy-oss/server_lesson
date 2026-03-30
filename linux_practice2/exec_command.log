@@ -1,0 +1,107 @@
+    1  ls /
+    2  ls /usr
+    3  pwd
+    4  cd /root
+    5  pwd
+    6  cd /usr
+    7  cd /home
+    8  mkdir test1
+    9  ls
+   10  cd /home
+   11  mkdir -p test2/test3
+   12  ls test2
+   13  cd /home
+   14  touch test1/index.php
+   15  ls test1
+   16  cd /home/test1 && ls
+   17  cd /home/test1
+   18  cp index.php copy.php
+   19  ls
+   20  cd /home
+   21  cp -r test1 test4
+   22  ls
+   23  ls test4
+   24  cd /home
+   25  mv test2/test3 test3
+   26  ls
+   27  mv test4 test1_copy
+   28  ls
+   29  ls test1
+   30  rm test1/copy.php
+   31  ls test1
+   32  rm -r test3
+   33  ls
+   34  rm test1_copy/*.php
+   35  ls test1_copy
+   36  cd /home
+   37  echo '# Hello World' > README.md
+   38  cat README.md
+   39  echo '# Server Lesson' > README.md
+   40  cat README.md
+   41  echo 'Linux Practice' >> README.md
+   42  echo '-----------------' >> README.md
+   43  cat README.md
+   44  cat README.md 
+   45  apt update -y && apt install -y vim
+   46  cd /home
+   47  vi README.md
+   48  export LANG=C.UTF-8
+   49  cd /home
+   50  vi README.md
+   51  cat README.md
+   52  cd /root
+   53  mkdir server_lesson && cd server_lesson
+   54  apt update -y && apt install -y git
+   55  git version
+   56  git init
+   57  touch first.txt
+   58  ls
+   59  cd server_lesson/linux_practice1
+   60  mkdir linux_practice1
+   61  mkdir -p linux_practice1/public
+   62  ls linux_practice1
+   63  touch public/index.php
+   64  cd linux_practice1
+   65  ls
+   66  touch public/index.php
+   67  ls
+   68  cd public
+   69  ls
+   70  cp index.php index_bk.php
+   71  ls
+   72  cd ..
+   73  cp -r public tmp
+   74  ls
+   75  cd tmp
+   76  ls
+   77  rm index_bk.php
+   78  ls
+   79  cd server_lesson
+   80  cd..
+   81  cd../..
+   82  pwd
+   83  cd ../..
+   84  touchREADME.md
+   85  touch README.md
+   86  vim README.md
+   87  mkdir linux_practice2
+   88  ls
+   89  mkdir linux_practice2/documents
+   90  cd linux_practice2/documents
+   91  touch gizumo{01..50}.md
+   92  ls
+   93  cd ../
+   94  mkdir trash
+   95  ls
+   96  mv documents/gizumo{20..40}.md trash
+   97  ls
+   98  cd trash
+   99  ls
+  100  cd server_lesson/linux_practice2
+  101  cd ../
+  102  touch .gitignore
+  103  ls
+  104  ls -a
+  105  pwd
+  106  vim .gitignore
+  107  history 300 > exec_command.log
